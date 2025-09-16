@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    color: white;
+}
+
+.navbar {
+    position: sticky;
+    height: auto;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+.logo img {
+    margin: 10px;
+    height: 35px;
+    width: auto;
+}
+
+.list {
+    display: flex;
+    gap: 20px;
+
+
+}
+
+.list a {
+    text-decoration: none;
+    color: rgba(215, 213, 213, 0.642);
+    position: relative;
+    right: 250px;
+}
+
+
+.list .home:hover,
+.about:hover,
+.contact:hover,
+.blog:hover {
+    text-decoration: underline;
+    color: white;
+}
+
+header {
+    text-align: center;
+    margin: 30px 0;
+
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: #00d4ff;
+}
+
+header p {
+    font-size: 1.2rem;
+    color: #ccc;
+}
+
+.card {
+    flex: 1 1 250px;
+    max-width: 300px;
+    color: white;
+    background: rgba(255, 254, 254, 0.1);
+    overflow: hidden;
+    margin: 35px;
+    transition: 0.3s;
+
+}
+
+.card:hover {
+    transform: scale(1.01);
+    box-shadow: 2px 2px 15px rgba(246, 246, 246, 0.346);
+    transform: translate(1px 1px);
+}
+
+.msd img {
+    height: auto;
+    width: 100%;
+}
+
+.apj img {
+    height: auto;
+
+    width: 100%;
+}
+
+.sm img {
+    height: auto;
+    width: 100%;
+    padding-bottom: 8px;
+}
+
+.details {
+    color: #ffffff;
+    text-align: center;
+
+}
+
+.info {
+    padding: 10px;
+}
+
+.link {
+    font-size: 30px;
+    color: #00d4ff;
+    text-decoration: none;
+
+
+}
+
+.link:hover {
+    text-decoration: underline;
+    text-decoration-color: rgb(255, 255, 255);
+    text-decoration-thickness: 1px;
+
+}
+
+.born {
+    color: white;
+    font-size: 14px;
+}
+
+.content {
+    display: flex;
+    flex-wrap: wrap;
+
+}
